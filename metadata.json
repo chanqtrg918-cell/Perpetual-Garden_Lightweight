@@ -1,0 +1,6 @@
+{
+  "name": "The Perpetual Garden",
+  "description": "An ultra-portable, peaceful numerical garden sandbox with 4x4 grid mechanics, growth scales, and zen harvesting routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
